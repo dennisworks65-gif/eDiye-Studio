@@ -1,0 +1,92 @@
+{
+  "slug": "soft-spell",
+  "title": "A portfolio the studio publishes itself",
+  "client": "Soft Spell",
+  "duration": "Design & build",
+  "date": "October 2026",
+  "tags": [
+    "Studio Portfolio",
+    "Sanity CMS",
+    "Next.js",
+    "Editorial"
+  ],
+  "hero_desc": "A new portfolio for an industrial design studio in Moorpark, California \u2014 built so every project, page and reel ships without a developer in the loop.",
+  "hero_banner": "assets/images/projects/soft-spell/hero.webp",
+  "card_image": "assets/images/projects/soft-spell/project-page.webp",
+  "hero_video": "assets/images/projects/soft-spell/reel.mp4",
+  "hero_video_poster": "assets/images/projects/soft-spell/hero-still.jpg",
+  "live_url": "https://softspell.studio",
+  "live_label": "Visit Soft Spell",
+  "results": [
+    {
+      "value": "No code",
+      "label": "Studio publishing",
+      "desc": "Every project, page and reel is edited in Sanity by the studio."
+    },
+    {
+      "value": "Seconds",
+      "label": "Publish to live",
+      "desc": "A published change appears on the site without a developer."
+    },
+    {
+      "value": "One build",
+      "label": "Design to system",
+      "desc": "Design and photography by The Offsite Agency; site and editing system built by eDiye."
+    }
+  ],
+  "about_label": "About the project",
+  "about_headline": "Soft Spell is an industrial design studio in Moorpark, California. Its projects include products for Dr. Squatch and Biom.",
+  "about_desc": "The Offsite Agency led the design and photography for Soft Spell's brand refresh; eDiye built the site and the editing system behind it, so the studio publishes every project itself. That meant a content model the studio could run, project pages that let the product photography lead, and a build with no developer in the publishing loop.",
+  "showcase_img_1": "assets/images/projects/soft-spell/project-page.webp",
+  "challenges_label": "The build",
+  "challenges_headline": "The studio publishes its own work \u2014 every project, page and reel.",
+  "challenges_desc": "Every project, page and reel is edited by the studio in a content studio built into the site. A published change appears on the live site within seconds, with no developer involved. Project pages lead with large photography, and the home page opens on a row of short motion reels of the studio's work. The system was built on Next.js with Sanity as the editing layer, so the content model stays legible to the people using it.",
+  "gallery": [
+    {
+      "src": "assets/images/projects/soft-spell/reels.jpg",
+      "caption": "Home page: a row of product reels opens the site"
+    },
+    {
+      "src": "assets/images/projects/soft-spell/studio-work.jpg",
+      "caption": "Selected work and the studio, edited in the same system"
+    },
+    {
+      "src": "assets/images/projects/soft-spell/mobile.webp",
+      "caption": "Responsive project pages on mobile"
+    },
+    {
+      "src": "assets/images/projects/soft-spell/hero-still.jpg",
+      "caption": "Product photography leads every project page"
+    }
+  ],
+  "quote": {
+    "text": "The studio publishes its own work. Every project, page and reel is edited in a content studio built into the site.",
+    "attribution": "eDiye Studio"
+  },
+  "summary_label": "Outcome",
+  "summary_headline": "An owned portfolio that moves at the speed of the studio.",
+  "summary_desc": "Projects and pages are edited and published by the studio without code, and a published change appears on the live site within seconds. The brand and art direction were led by The Offsite Agency; the site and the editing system behind it were built by eDiye on Next.js and Sanity.",
+  "related": [
+    {
+      "slug": "kura",
+      "client": "KURA",
+      "title": "72 independent shops, one curated platform",
+      "tags": ["Shopify", "Marketplace"],
+      "image": "assets/images/projects/kura/hero.webp"
+    },
+    {
+      "slug": "parure-london",
+      "client": "Parure London",
+      "title": "A headless Shopify storefront for fine jewellery",
+      "tags": ["Shopify", "Headless"],
+      "image": "assets/images/projects/parure-london/hero.jpg"
+    },
+    {
+      "slug": "op1-field",
+      "client": "OP-1 Field",
+      "title": "Tactile synthesizer screen graphics",
+      "tags": ["Hardware UI", "Design System"],
+      "image": "assets/images/projects/op1-field/cover.webp"
+    }
+  ]
+}

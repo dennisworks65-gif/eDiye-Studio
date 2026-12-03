@@ -1,0 +1,90 @@
+{
+  "slug": "parure-london",
+  "title": "A headless Shopify storefront for fine jewellery",
+  "client": "Parure London",
+  "duration": "Replatform",
+  "date": "February 2026",
+  "tags": [
+    "Shopify",
+    "Headless",
+    "Webflow Replatform",
+    "Jewellery"
+  ],
+  "hero_desc": "A storefront as distinctive as the collection \u2014 rebuilt from Webflow as a custom headless Shopify commerce experience.",
+  "hero_banner": "assets/images/projects/parure-london/hero.jpg",
+  "card_image": "assets/images/projects/parure-london/shop.webp",
+  "live_url": "https://www.parurelondon.com",
+  "live_label": "Visit Parure London",
+  "results": [
+    {
+      "value": "Headless",
+      "label": "Storefront",
+      "desc": "A custom front end on Shopify's Storefront API."
+    },
+    {
+      "value": "Shopify",
+      "label": "Commerce",
+      "desc": "Products, collections, stock, regional prices and checkout stay managed in Shopify."
+    },
+    {
+      "value": "Consent",
+      "label": "Aware tracking",
+      "desc": "Storefront events through GTM and GA4, denied until the visitor chooses."
+    }
+  ],
+  "about_label": "About the project",
+  "about_headline": "Parure London moved from Webflow to a custom headless Shopify storefront.",
+  "about_desc": "We carried its warm, editorial art direction across shopping, product discovery and checkout, while keeping products, collections and regional pricing managed in Shopify. Search, consent-aware tracking and legacy redirects are built into the same system.",
+  "showcase_img_1": "assets/images/projects/parure-london/shop.webp",
+  "challenges_label": "What we built",
+  "challenges_headline": "A custom storefront, not a theme swap.",
+  "challenges_desc": "The interface was designed around Parure's own palette, typography, close-up campaign photography and sculptural product imagery. The same visual system holds from the home page through collections and product detail. Products, collections, variants, stock, regional prices and checkout stay in Shopify. The custom storefront adds a live bag, discount links, product search and recently viewed items without splitting the customer journey. The store sends structured storefront events through Google Tag Manager and Google Analytics, with consent denied until the visitor chooses. Product data, breadcrumbs, metadata and the sitemap are rendered for search engines, while primary Webflow URLs redirect into the new structure.",
+  "gallery": [
+    {
+      "src": "assets/images/projects/parure-london/product.webp",
+      "caption": "Product page: variant selection, regional pricing and the live bag"
+    },
+    {
+      "src": "assets/images/projects/parure-london/search.webp",
+      "caption": "Search overlay and recently viewed items"
+    },
+    {
+      "src": "assets/images/projects/parure-london/collection.webp",
+      "caption": "Archive and collection pages carried over from the editorial direction"
+    },
+    {
+      "src": "assets/images/projects/parure-london/faq.webp",
+      "caption": "Questions and answers, built into the same storefront"
+    }
+  ],
+  "quote": {
+    "text": "Parure London moved from Webflow to a headless Shopify storefront without trading away the brand's editorial character.",
+    "attribution": "eDiye Studio"
+  },
+  "summary_label": "Outcome",
+  "summary_headline": "Shopify stays underneath the purchase. The brand stays on top.",
+  "summary_desc": "Products, collections, stock and regional prices remain managed in Shopify. Discovery, variants, bag, discounts and checkout move through the same storefront. Server-rendered pages, structured product data and legacy redirects support search without changing the experience the brand already earned.",
+  "related": [
+    {
+      "slug": "kura",
+      "client": "KURA",
+      "title": "72 independent shops, one curated platform",
+      "tags": ["Shopify", "Marketplace"],
+      "image": "assets/images/projects/kura/hero.webp"
+    },
+    {
+      "slug": "soft-spell",
+      "client": "Soft Spell",
+      "title": "A portfolio the studio publishes itself",
+      "tags": ["Sanity CMS", "Next.js"],
+      "image": "assets/images/projects/soft-spell/hero.webp"
+    },
+    {
+      "slug": "fragile-base",
+      "client": "Fragile Base",
+      "title": "Contemporary fashion house digital flagship",
+      "tags": ["E-Commerce", "Brand Direction"],
+      "image": "assets/images/projects/fragile-base/hero_showcase.webp"
+    }
+  ]
+}

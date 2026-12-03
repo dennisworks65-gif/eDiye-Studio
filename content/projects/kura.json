@@ -1,0 +1,103 @@
+{
+  "slug": "kura",
+  "title": "72 independent shops. One curated platform.",
+  "client": "KURA",
+  "duration": "Ongoing platform",
+  "date": "March 2026",
+  "tags": [
+    "Shopify",
+    "Marketplace",
+    "Product Design",
+    "Multi-store"
+  ],
+  "hero_desc": "One discovery surface for furniture, lighting, rugs, tableware, art and objects — while every independent shop keeps its own inventory, cart and checkout.",
+  "hero_banner": "assets/images/projects/kura/hero.webp",
+  "card_image": "assets/images/projects/kura/journal.webp",
+  "live_url": "https://kuraedit.com",
+  "live_label": "Visit KURA",
+  "results": [
+    {
+      "value": "72",
+      "label": "Independent shops",
+      "desc": "Live on one curated platform, counted 10 October 2026."
+    },
+    {
+      "value": "8,700",
+      "label": "Products to discover",
+      "desc": "Across those shops on the same date."
+    },
+    {
+      "value": "Per shop",
+      "label": "Checkout",
+      "desc": "Every order stays with the brand that owns the product."
+    }
+  ],
+  "about_label": "About the platform",
+  "about_headline": "KURA brings independent Shopify shops into one curated catalogue without forcing them into one back office.",
+  "about_desc": "KURA curates independent Shopify shops into one discovery surface for furniture, lighting, rugs, tableware, art and objects. Products are selected and browsed across the network, while each shop keeps its own inventory and checkout. We built the multi-store platform, catalogue, per-shop carts, editorial layer, brand invitation and owner tools as one system.",
+  "showcase_img_1": "assets/images/projects/kura/catalogue.webp",
+  "challenges_label": "What we built",
+  "challenges_headline": "A catalogue without a central warehouse. Each shop keeps its checkout.",
+  "challenges_desc": "KURA brings products from independent Shopify shops into one curated catalogue. The source shop remains responsible for the product and inventory while KURA makes the network searchable as one. Carts stay separated by shop, and every purchase is completed with the shop that owns the product. Shoppers get one discovery layer without forcing every brand into one back office. Curation is part of the product: collection pages, brand profiles, search, country-aware browsing and the journal give shoppers more than a product grid. Brands can request consideration, then join through a guided Shopify connection.",
+  "gallery": [
+    {
+      "src": "assets/images/projects/kura/product-page.webp",
+      "caption": "Product page: variants, stock and checkout stay with the source shop"
+    },
+    {
+      "src": "assets/images/projects/kura/invitation.webp",
+      "caption": "Invitation flow: brands apply for consideration, then connect through Shopify"
+    },
+    {
+      "src": "assets/images/projects/kura/journal.webp",
+      "caption": "Collection Journal: editorial stories sit alongside the catalogue"
+    },
+    {
+      "src": "assets/images/projects/kura/search.webp",
+      "caption": "Search and filters across the network catalogue"
+    },
+    {
+      "src": "assets/images/projects/kura/brand-page.webp",
+      "caption": "Brand profile with its own collection and stock"
+    }
+  ],
+  "quote": {
+    "text": "KURA looks like a single catalogue. Underneath, it is 72 independent Shopify stores, each with its own cart, stock and checkout.",
+    "attribution": "eDiye Studio"
+  },
+  "summary_label": "Outcome",
+  "summary_headline": "One discovery layer. Every checkout kept where it belongs.",
+  "summary_desc": "Since launching in March 2026, KURA has grown to 72 independent shops and 8,700 products warehoused by 10 October 2026. Shoppers get one searchable discovery surface; brands keep control of their own inventory, carts and checkout.",
+  "related": [
+    {
+      "slug": "parure-london",
+      "client": "Parure London",
+      "title": "A headless Shopify storefront for fine jewellery",
+      "tags": [
+        "Shopify",
+        "Headless"
+      ],
+      "image": "assets/images/projects/parure-london/hero.jpg"
+    },
+    {
+      "slug": "soft-spell",
+      "client": "Soft Spell",
+      "title": "A portfolio the studio publishes itself",
+      "tags": [
+        "Sanity CMS",
+        "Next.js"
+      ],
+      "image": "assets/images/projects/soft-spell/hero.webp"
+    },
+    {
+      "slug": "netto",
+      "client": "Netto",
+      "title": "Careers platform & employer brand experience",
+      "tags": [
+        "E-Commerce",
+        "Brand Direction"
+      ],
+      "image": "assets/images/projects/netto/netto_cover.webp"
+    }
+  ]
+}

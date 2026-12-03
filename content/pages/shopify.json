@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "eyebrow": "Shopify Practice",
+    "title": "Checkout stays on Shopify.",
+    "title_accent": "Everything else is ours to build.",
+    "tagline": "Storefronts, catalogues and operations for brands that have outgrown the template.",
+    "desc": "We keep payments, taxes, fraud, gift cards and the order record on Shopify — the part of a store that must never be clever. The storefront, the catalogue and the systems around it are where we spend the design and engineering.",
+    "image": "assets/images/projects/parure-london/hero.jpg",
+    "image_caption": "Parure London — headless Shopify storefront, built by eDiye",
+    "primary_cta_label": "See the Shopify work",
+    "primary_cta_link": "#shopify-work",
+    "secondary_cta_label": "Tell us about your store",
+    "secondary_cta_link": "contact.html",
+    "meta_description": "Shopify storefronts, headless builds and catalogue systems for brands that have outgrown the template. Checkout stays on Shopify; eDiye builds everything around it."
+  },
+  "proof": [
+    {
+      "value": "72",
+      "label": "independent shops on one KURA platform"
+    },
+    {
+      "value": "8,700",
+      "label": "products in that live catalogue"
+    },
+    {
+      "value": "Feb 2026",
+      "label": "Parure London live on headless Shopify"
+    }
+  ],
+  "approach": {
+    "badge": "Approach",
+    "heading": "Three ways to build on Shopify. Pick the one that fits the store you run today.",
+    "subtext": "Checkout does not move. What sits above it can: a Liquid theme rebuilt in place, a headless storefront on the Storefront API, or a fully custom site with Shopify checkout on its own subdomain. The right answer depends on the design, the team and the apps already in the admin.",
+    "options": [
+      {
+        "number": "01",
+        "tag": "Liquid",
+        "title": "A theme rebuilt in place",
+        "desc": "For stores that need to stay on Liquid. We rebuild the theme around the brand's design system and keep every installed app working — the team keeps the admin it knows, and the store stops looking like a template.",
+        "best_for": "Best for: established catalogues, app-heavy admin, a team already working in Shopify."
+      },
+      {
+        "number": "02",
+        "tag": "Storefront API",
+        "title": "A headless storefront",
+        "desc": "For brands whose design has outgrown a theme. The storefront is ours; the cart and checkout are Shopify's. This is how KURA and Parure London run today.",
+        "best_for": "Best for: editorial commerce, marketplaces, multi-market pricing and search."
+      },
+      {
+        "number": "03",
+        "tag": "Hosted checkout",
+        "title": "Checkout on its own subdomain",
+        "desc": "For brands that want a fully custom site and Shopify's hosted checkout at the same time. Checkout lives on a shop subdomain and attribution survives the hop, so the marketing site and the store keep their own jobs.",
+        "best_for": "Best for: content-led launches, custom platforms and existing marketing sites."
+      }
+    ]
+  },
+  "capabilities": {
+    "badge": "What we build",
+    "heading": "The storefront is where a brand earns its price. That is where we spend the design.",
+    "subtext": "One catalogue, one admin, one team responsible for the result. Everything below connects to the same Shopify store rather than sitting beside it.",
+    "items": [
+      {
+        "title": "Storefront design & build",
+        "desc": "Editorial product pages, collection filters, live bag, discount links and recently viewed items — designed for the brand's palette, typography and photography, not a theme preset."
+      },
+      {
+        "title": "Headless architecture",
+        "desc": "Storefront API and Next.js front ends, with products, collections, stock, regional prices and checkout still managed inside Shopify."
+      },
+      {
+        "title": "Catalogue & multi-store",
+        "desc": "Normalisation, per-shop carts, country-aware browsing, brand invitations and owner tools that leave each seller responsible for its own inventory."
+      },
+      {
+        "title": "Search, SEO & migration",
+        "desc": "Server-rendered pages, structured product data, dynamic sitemaps, breadcrumbs and 1:1 redirect maps when a store moves from Webflow or another platform."
+      },
+      {
+        "title": "Tracking & consent",
+        "desc": "GTM and GA4 installs with consent mode, storefront events, and checkout attribution that survives the hop to a shop subdomain."
+      },
+      {
+        "title": "Trade, email & operations",
+        "desc": "Trade portals, pre-orders, subscriptions, transactional email from the brand's own domain, and the reporting that tells the team what changed."
+      }
+    ]
+  },
+  "work": {
+    "badge": "Selected work",
+    "heading": "Two Shopify builds. One editorial system.",
+    "subtext": "A multi-store marketplace, a headless replatform, and a studio portfolio that publishes itself. Different storefronts, same principle: keep the commerce platform honest and build the interface around it.",
+    "project_slugs": [
+      "kura",
+      "parure-london",
+      "soft-spell"
+    ],
+    "note": "Soft Spell runs on Sanity and Next.js rather than Shopify commerce — included here as the same editorial publishing rigour we build around Shopify catalogues."
+  },
+  "quote": {
+    "text": "Shopify's checkout is the part of a store that must never be clever. We never rebuild it.",
+    "attribution": "eDiye® Studio, on Shopify commerce"
+  },
+  "faq": [
+    {
+      "question": "Do you rebuild Shopify checkout?",
+      "answer": "No. Checkout handles payments, taxes, fraud, gift cards, discounts and a thousand edge cases, and it improves every quarter without anyone on your side maintaining it. We build the storefront and the systems around it, and leave checkout to Shopify."
+    },
+    {
+      "question": "Which of the three builds is right for my store?",
+      "answer": "If the team lives in the Shopify admin and the apps are load-bearing, a theme rebuilt in place is usually right. If the design has outgrown a theme, or the catalogue becomes a marketplace, go headless on the Storefront API. If you want a fully custom site with Shopify's hosted checkout, keep checkout on a shop subdomain. We recommend one after looking at the current store, not before."
+    },
+    {
+      "question": "Can we keep our existing Shopify apps?",
+      "answer": "A Liquid theme rebuild keeps every installed app working. A headless storefront keeps the commerce apps that operate on the Shopify side, while front-end apps that inject scripts into the theme need to be re-evaluated and usually rebuilt into the new storefront. We audit the app list during discovery and name what moves, what retires and what needs replacing."
+    },
+    {
+      "question": "We are on Webflow. Can you move us to Shopify?",
+      "answer": "Yes — Parure London moved from Webflow to a custom headless Shopify storefront. The art direction carried across shopping, product discovery and checkout; products, collections and regional pricing moved into Shopify; legacy Webflow URLs redirect into the new structure."
+    },
+    {
+      "question": "How do we start a Shopify project?",
+      "answer": "We start with the store you run today: catalogue size, markets and currencies, existing apps, who edits the site, and the commercial bottleneck. From there we recommend one of the three builds, scope the milestones and give you a transparent timeline before kickoff."
+    }
+  ]
+}

@@ -65,6 +65,16 @@
 - **Korten**: Traditional craftsmanship elevated into a modern brand identity.
 - **OP-1 Field**: Tactile hardware interface and screen graphics system.
 - **Hectic**: Fast-growth lifestyle brand identity and e-commerce platform.
+- **KURA**: 72 independent Shopify shops on one curated discovery platform, each keeping its own cart, inventory and checkout. Live at https://kuraedit.com.
+- **Parure London**: Fine jewellery replatformed from Webflow to a custom headless Shopify storefront, with regional pricing, search, consent-aware tracking and legacy redirects. Live at https://www.parurelondon.com.
+- **Soft Spell**: Industrial design studio portfolio on Next.js and Sanity, built so the studio publishes every project itself without code. Live at https://softspell.studio.
+
+## Shopify Practice
+- URL: https://www.ediyestudio.com.ng/shopify.html
+- Position: Checkout, payments, taxes, fraud and the order record stay on Shopify. eDiye builds the storefront, catalogue and operations around it.
+- Three builds: a Liquid theme rebuilt in place; a headless storefront on the Shopify Storefront API; a custom site with Shopify hosted checkout on its own subdomain.
+- Scope: storefront design and build, headless architecture, multi-store catalogues and per-shop checkouts, search and SEO migration, consent-aware GTM/GA4 tracking, trade and email operations.
+
 
 ## Key Questions Answered (AEO Direct Answers)
 - **What is eDiye Studio?** eDiye Studio is an independent web design, brand identity, and e-commerce development studio based in Nigeria and working globally with ambitious brands across SaaS, tech, fashion, and lifestyle.
@@ -77,6 +87,7 @@
 - Home: https://www.ediyestudio.com.ng/
 - About: https://www.ediyestudio.com.ng/about.html
 - Projects: https://www.ediyestudio.com.ng/works.html
-- Services Hub: https://www.ediyestudio.com.ng/shopify.html
+- Services Hub: https://www.ediyestudio.com.ng/services.html
+- Shopify Studio: https://www.ediyestudio.com.ng/shopify.html
 - Articles: https://www.ediyestudio.com.ng/articles.html
 - Contact: https://www.ediyestudio.com.ng/contact.html

@@ -1,0 +1,30 @@
+{
+  "brand_logo_text": "eDiye",
+  "brand_logo_sub": "Clarity over clutter.",
+  "links": [
+    {
+      "label": "About",
+      "url": "about.html"
+    },
+    {
+      "label": "Projects",
+      "url": "works.html"
+    },
+    {
+      "label": "Shopify",
+      "url": "shopify.html"
+    },
+    {
+      "label": "Services",
+      "url": "services.html"
+    },
+    {
+      "label": "Articles",
+      "url": "articles.html"
+    },
+    {
+      "label": "Contact",
+      "url": "contact.html"
+    }
+  ]
+}

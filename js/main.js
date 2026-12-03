@@ -132,6 +132,13 @@ function initFaqAccordion() {
 
     if (!header || !content) return;
 
+    const setExpanded = (value) => {
+      header.setAttribute('aria-expanded', value ? 'true' : 'false');
+    };
+
+    if (!header.hasAttribute('role')) header.setAttribute('role', 'button');
+    if (!header.hasAttribute('tabindex')) header.setAttribute('tabindex', '0');
+
     header.addEventListener('click', () => {
       const isActive = item.classList.contains('active');
 
@@ -141,6 +148,8 @@ function initFaqAccordion() {
           other.classList.remove('active');
           const otherContent = other.querySelector('.accordion-content, .faq-accordion-body');
           if (otherContent) otherContent.style.maxHeight = null;
+          const otherHeader = other.querySelector('.accordion-header, .faq-accordion-header');
+          if (otherHeader) otherHeader.setAttribute('aria-expanded', 'false');
         }
       });
 
@@ -148,9 +157,18 @@ function initFaqAccordion() {
       if (isActive) {
         item.classList.remove('active');
         content.style.maxHeight = null;
+        setExpanded(false);
       } else {
         item.classList.add('active');
         content.style.maxHeight = content.scrollHeight + 30 + 'px';
+        setExpanded(true);
+      }
+    });
+
+    header.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        header.click();
       }
     });
   });
@@ -162,6 +180,8 @@ function initFaqAccordion() {
       if (content) {
         content.style.maxHeight = content.scrollHeight + 30 + 'px';
       }
+      const header = item.querySelector('.accordion-header, .faq-accordion-header');
+      if (header) header.setAttribute('aria-expanded', 'true');
       const icon = item.querySelector('.accordion-toggle-icon, .toggle-symbol');
       if (icon) icon.textContent = '–';
     }
@@ -316,7 +336,8 @@ function initMobileNav() {
           <a href="${prefix}index.html" class="mobile-nav-link">Home</a>
           <a href="${prefix}about.html" class="mobile-nav-link">About</a>
           <a href="${prefix}works.html" class="mobile-nav-link">Projects</a>
-          <a href="${prefix}shopify.html" class="mobile-nav-link">Services</a>
+          <a href="${prefix}shopify.html" class="mobile-nav-link">Shopify</a>
+          <a href="${prefix}services.html" class="mobile-nav-link">Services</a>
           <a href="${prefix}articles.html" class="mobile-nav-link">Articles</a>
           <a href="${prefix}contact.html" class="mobile-nav-link">Contact</a>
         </nav>

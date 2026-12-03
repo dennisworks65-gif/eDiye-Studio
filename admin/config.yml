@@ -29,6 +29,28 @@ collections:
       - { label: "Tags", name: "tags", widget: "list", default: ["Design", "Branding"] }
       - { label: "Hero Description", name: "hero_desc", widget: "text" }
       - { label: "Hero Banner Visual", name: "hero_banner", widget: "image" }
+      - { label: "Card / Thumbnail Visual", name: "card_image", widget: "image", required: false, hint: "Optional crop used on the projects grid. Falls back to the hero banner." }
+      - { label: "Live Site URL", name: "live_url", widget: "string", required: false, hint: "e.g. https://kuraedit.com" }
+      - { label: "Live Site Button Label", name: "live_label", widget: "string", required: false, default: "Visit live site" }
+      - { label: "Hero Motion Video (MP4)", name: "hero_video", widget: "file", required: false, hint: "Optional. Replaces the hero image with a looping muted video." }
+      - { label: "Hero Motion Poster Image", name: "hero_video_poster", widget: "image", required: false }
+
+      - label: "Results / Proof Points"
+        name: "results"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Value", name: "value", widget: "string" }
+          - { label: "Label", name: "label", widget: "string" }
+          - { label: "Description", name: "desc", widget: "text", required: false }
+
+      - label: "Pull Quote"
+        name: "quote"
+        widget: "object"
+        required: false
+        fields:
+          - { label: "Quote", name: "text", widget: "text" }
+          - { label: "Attribution", name: "attribution", widget: "string" }
 
       - { label: "About Section Label", name: "about_label", widget: "string", default: "About the project" }
       - { label: "About Headline", name: "about_headline", widget: "string" }
@@ -241,7 +263,7 @@ collections:
 
       # --- SERVICES HUB PAGE ---
       - name: "services_hub"
-        label: "Services Hub (shopify.html)"
+        label: "Services Hub (services.html)"
         file: "content/pages/services-hub.json"
         fields:
           - label: "Hero Section"
@@ -283,6 +305,90 @@ collections:
             fields:
               - { label: "Endorsement Quote", name: "quote", widget: "text" }
               - { label: "Author Title & Company", name: "author", widget: "string" }
+
+          - label: "FAQ Items"
+            name: "faq"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
+
+      # --- SHOPIFY PRACTICE PAGE ---
+      - name: "shopify_practice"
+        label: "Shopify Practice (shopify.html)"
+        file: "content/pages/shopify.json"
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow Badge", name: "eyebrow", widget: "string" }
+              - { label: "Headline", name: "title", widget: "string" }
+              - { label: "Headline Accent", name: "title_accent", widget: "string" }
+              - { label: "Tagline", name: "tagline", widget: "text" }
+              - { label: "Description", name: "desc", widget: "text" }
+              - { label: "SEO Meta Description", name: "meta_description", widget: "text", required: false }
+              - { label: "Hero Visual", name: "image", widget: "image" }
+              - { label: "Hero Visual Caption", name: "image_caption", widget: "string" }
+              - { label: "Primary CTA Label", name: "primary_cta_label", widget: "string" }
+              - { label: "Primary CTA Link", name: "primary_cta_link", widget: "string" }
+              - { label: "Secondary CTA Label", name: "secondary_cta_label", widget: "string" }
+              - { label: "Secondary CTA Link", name: "secondary_cta_link", widget: "string" }
+
+          - label: "Proof Bar"
+            name: "proof"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+
+          - label: "Three Build Approaches"
+            name: "approach"
+            widget: "object"
+            fields:
+              - { label: "Badge Label", name: "badge", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subtext", name: "subtext", widget: "text" }
+              - label: "Approach Options"
+                name: "options"
+                widget: "list"
+                fields:
+                  - { label: "Number", name: "number", widget: "string" }
+                  - { label: "Tech Tag", name: "tag", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+                  - { label: "Best For", name: "best_for", widget: "string" }
+
+          - label: "Capabilities Section"
+            name: "capabilities"
+            widget: "object"
+            fields:
+              - { label: "Badge Label", name: "badge", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subtext", name: "subtext", widget: "text" }
+              - label: "Capability Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+
+          - label: "Selected Work Section"
+            name: "work"
+            widget: "object"
+            fields:
+              - { label: "Badge Label", name: "badge", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subtext", name: "subtext", widget: "text" }
+              - { label: "Project Slugs", name: "project_slugs", widget: "list" }
+              - { label: "Footnote", name: "note", widget: "text" }
+
+          - label: "Quote Band"
+            name: "quote"
+            widget: "object"
+            fields:
+              - { label: "Quote", name: "text", widget: "text" }
+              - { label: "Attribution", name: "attribution", widget: "string" }
 
           - label: "FAQ Items"
             name: "faq"
